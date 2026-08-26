@@ -222,27 +222,24 @@ I'm particularly interested in systems that involve:
 
 ---
 
-# 📊 GitHub Statistics
+# GitHub Statistics Section
+
+## 📊 GitHub Activity
 
 <p align="center">
-  <img
-    width="48%"
-    src="https://github-readme-stats.vercel.app/api?username=amit864kum&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true"
-    alt="Amit Kumar's GitHub Statistics"
-  />
-  <img
-    width="48%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=amit864kum&layout=compact&theme=github_dark&hide_border=true&langs_count=8"
-    alt="Amit Kumar's Top Languages"
-  />
+  <a href="https://github.com/amit864kum">
+    <img src="https://komarev.com/ghpvc/?username=amit864kum&label=Profile%20Views&style=for-the-badge" alt="Profile Views" />
+  </a>
 </p>
 
 <p align="center">
-  <img
-    width="70%"
-    src="https://nirzak-streak-stats.vercel.app/?user=amit864kum&theme=github-dark-blue&hide_border=true"
-    alt="Amit Kumar's GitHub Streak"
-  />
+  <b>Explore my repositories, projects, and contributions directly on GitHub.</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/amit864kum?tab=repositories">
+    <img src="https://img.shields.io/badge/View%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repositories" />
+  </a>
 </p>
 
 ---
