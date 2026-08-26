@@ -1,4 +1,3 @@
-# GitHub Profile README.md
 
 <h1 align="center">Hi 👋, I'm Amit Kumar</h1>
 
