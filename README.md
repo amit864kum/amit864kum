@@ -1,18 +1,289 @@
-# 💫 About Me:
-I'm currently working on the full stack development as well as blockchain-enabled federated learning.<br>I'm currently learning about the blockchain and deep learning.<br>My name is Amit Kumar, and I am currently pursuing a B.Tech. from Nalanda College of Engineering.
+# GitHub Profile README.md
 
+<h1 align="center">Hi 👋, I'm Amit Kumar</h1>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/amit_864kumar) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/amit864kumar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vatsahhc@gmail.com) 
+<h3 align="center">
+Full-Stack Developer | Blockchain | Distributed Systems | Federated Learning
+</h3>
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=amit864kum&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=amit864kum&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=amit864kum&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+I build full-stack applications and distributed systems with a focus on backend engineering, blockchain, federated learning, and scalable software architecture.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/amit864kumar/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/amit864kum">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/amit_864kumar">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="mailto:vatsahhc@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://amit-three.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=amit864kum&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👨‍💻 About Me
+
+I'm **Amit Kumar**, currently pursuing a **B.Tech at Nalanda College of Engineering**.
+
+My primary interests lie in **full-stack development, backend engineering, blockchain, distributed systems, and federated learning**.
+
+I enjoy building systems where application architecture, data integrity, security, and real-world workflows come together.
+
+My recent work involves technologies such as **Hyperledger Fabric, FastAPI, Next.js, PostgreSQL, Docker, Python, TypeScript, Go, and IPFS**.
+
+* 🔗 Building and exploring **permissioned blockchain systems**
+* ⚙️ Developing **backend applications and APIs**
+* 🏗️ Interested in **distributed systems and system architecture**
+* 🧠 Working with **federated learning and deep learning**
+* 🔐 Exploring secure and tamper-evident application architectures
+* ☁️ Working with cloud deployment and infrastructure
+* 📚 Continuously improving my understanding of software engineering and system design
+
+---
+
+# 🚀 Featured Projects
+
+## ⛓️ ChainLand
+
+### Permissioned Blockchain-Based Land Record Management System
+
+**ChainLand** is a full-stack, permissioned blockchain prototype designed to explore an important systems question:
+
+> **How can land records remain verifiable, tamper-evident, and governed across multiple authorities without sacrificing operational efficiency?**
+
+The platform implements end-to-end workflows for:
+
+* Land registration
+* Ownership transfer
+* Mutation
+* Verification
+* Taxation
+* Mortgages
+* Disputes
+* Identity management
+* Controlled organization onboarding
+
+### 🏗️ Architecture
+
+`Hyperledger Fabric` • `Go Chaincode` • `Fabric Gateway` • `FastAPI` • `PostgreSQL` • `Private IPFS` • `Next.js` • `TypeScript` • `Docker`
+
+### 🔐 Key Engineering Concepts
+
+* Multi-stage approval workflows
+* Maker-checker governance
+* Jurisdiction enforcement
+* Role-based authorization
+* Idempotency
+* Auditability
+* Ledger-to-database reconciliation
+* Mortgage and dispute-based parcel restrictions
+* Separation of authoritative blockchain state from operational application data
+
+> **Blockchain protects authoritative state and shared trust, while conventional systems handle workflows, search, and user experience.**
+
+*ChainLand is a fictional, non-production research prototype and has no legal or governmental authority.*
+
+---
+
+## 🛡️ Byzantine-Resilient Federated Learning
+
+A research-oriented system exploring **blockchain-enabled federated learning**, distributed model training, privacy preservation, and resilience against malicious or Byzantine participants.
+
+The project explores areas including:
+
+* Federated learning
+* Blockchain-based coordination
+* Byzantine-resilient aggregation
+* Privacy-preserving machine learning
+* Distributed model training
+* Decentralized storage
+* Experimental evaluation
+
+### Technologies & Concepts
+
+`Python` • `PyTorch` • `Federated Learning` • `Blockchain` • `IPFS` • `Distributed Systems`
+
+🔗 **[View Repository](https://github.com/amit864kum/Byzantine-Resilient-Federated-Learning)**
+
+---
+
+## 🎵 Museiac
+
+### Professional Music Distribution Platform
+
+A full-stack web application for a music distribution platform that enables artists to publish and manage releases across global streaming services.
+
+The platform includes work across:
+
+* User onboarding
+* Release management workflows
+* Dashboard development
+* Responsive interfaces
+* Backend integration
+* Application deployment
+
+### Technologies
+
+`Next.js` • `Node.js` • `Express.js` • `PostgreSQL` • `AWS`
+
+🌐 **[View Live Project](https://www.museiac.com/)**
+
+---
+
+# 🛠️ Technical Skills
+
+## 💻 Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,go,c,cpp" />
+</p>
+
+`Python` • `JavaScript` • `TypeScript` • `Go` • `C` • `C++`
+
+---
+
+## 🎨 Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css" />
+</p>
+
+`React` • `Next.js` • `HTML` • `CSS` • `React Native`
+
+---
+
+## ⚙️ Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express" />
+</p>
+
+`FastAPI` • `Node.js` • `Express.js` • `REST APIs`
+
+---
+
+## 🗄️ Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql" />
+</p>
+
+`PostgreSQL` • `MongoDB` • `MySQL`
+
+---
+
+## ⛓️ Blockchain & Distributed Systems
+
+`Hyperledger Fabric` • `Go Chaincode` • `Fabric Gateway` • `IPFS` • `Web3.js` • `Smart Contracts` • `Distributed Systems`
+
+---
+
+## 🧠 Machine Learning
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
+</p>
+
+`PyTorch` • `TensorFlow` • `NumPy` • `Federated Learning` • `Deep Learning`
+
+---
+
+## ☁️ Cloud, DevOps & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github,vercel,firebase" />
+</p>
+
+`AWS` • `Docker` • `Linux` • `Git` • `GitHub` • `Vercel` • `Firebase`
+
+---
+
+# 🧩 What I Like to Build
+
+I'm particularly interested in systems that involve:
+
+* 🔐 **Security and data integrity**
+* ⛓️ **Permissioned blockchain architectures**
+* ⚙️ **Backend services and APIs**
+* 🌐 **Full-stack applications**
+* 🔄 **Distributed workflows**
+* 🏗️ **System design and software architecture**
+* 🧠 **Federated and decentralized machine learning**
+* ☁️ **Cloud-based application deployment**
+
+---
+
+# 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    width="48%"
+    src="https://github-readme-stats.vercel.app/api?username=amit864kum&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true"
+    alt="Amit Kumar's GitHub Statistics"
+  />
+  <img
+    width="48%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=amit864kum&layout=compact&theme=github_dark&hide_border=true&langs_count=8"
+    alt="Amit Kumar's Top Languages"
+  />
+</p>
+
+<p align="center">
+  <img
+    width="70%"
+    src="https://nirzak-streak-stats.vercel.app/?user=amit864kum&theme=github-dark-blue&hide_border=true"
+    alt="Amit Kumar's GitHub Streak"
+  />
+</p>
+
+---
+
+## 👁️ Profile Views
+
+<p align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=amit864kum&label=Profile%20Views&style=for-the-badge"
+    alt="Profile Views"
+  />
+</p>
+
+---
+
+# 🎯 Areas of Interest
+
+<p align="center">
+
+`Distributed Systems` • `Backend Engineering` • `Permissioned Blockchain` • `System Design` • `Full-Stack Development` • `Federated Learning` • `Machine Learning` • `Cloud Infrastructure`
+
+</p>
+
+---
+
+# 🤝 Connect With Me
+
+I'm always interested in discussing **software engineering, blockchain, distributed systems, federated learning, backend development, and full-stack engineering**.
+
+🌐 **Portfolio:** [amit-three.vercel.app](https://amit-three.vercel.app/)
+
+💼 **LinkedIn:** [linkedin.com/in/amit864kumar](https://www.linkedin.com/in/amit864kumar/)
+
+💻 **GitHub:** [github.com/amit864kum](https://github.com/amit864kum)
+
+📸 **Instagram:** [instagram.com/amit_864kumar](https://instagram.com/amit_864kumar)
+
+📧 **Email:** [vatsahhc@gmail.com](mailto:vatsahhc@gmail.com)
+
+---
+
+<p align="center">
+  <b>Building reliable systems where software engineering meets distributed trust.</b>
+</p>
